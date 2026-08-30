@@ -82,6 +82,20 @@ chips: [
 ];
 
 export const experience = [
+    {
+    kind: "Part-time",
+    date: "July 2026 – Present",
+    role: "Backend Developer Intern",
+    org: "Local Grown Salads",
+    location: "Hybrid, Charlotte, NC",
+    bullets: [
+      "Built an automated Bill of Materials (BOM) cloning system in Odoo 17 using Python and the Odoo ORM, extending product.template with custom fields and enabling new product variants to inherit components from master BOMs without manual entry.",
+      "Designed a BOM recipe engine that auto-generates component lists for 7 product-packaging combinations (Microgreens, Herbs, Greens, Small Vegetables), integrating with Odoo's Manufacturing module (mrp.bom, mrp.bom.line) to sync Bills of Materials and Work Orders.",
+      "Analyzed SOPs, XML product data, and PostgreSQL schemas to correct component names across BOMs, validating changes via the Odoo shell and PostgreSQL in a Docker-based development environment.",
+      "Investigated data mapping (LGS_Data_Mapping_2025) to link growing-location context (Farm, Growroom, Grow Unit, Harvest/Crop) to real-time Inspector alerts, identifying alert_id as the reliable join key and proposing a fix for a farm_id linkage gap.",
+      "Collaborated cross-functionally with the Inspector team in an Agile/Scrum environment (JIRA, Git/GitHub PR workflow) to scope a Python package for real-time growing-location integration, authoring technical documentation of findings and integration approach.",
+    ],
+  },
   {
     kind: "Part-time",
     date: "Jan 2026 – Present",
