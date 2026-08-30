@@ -12,7 +12,7 @@ export const profile = {
     email: "arnav.1508.srivastava@gmail.com",
     linkedin: "https://www.linkedin.com/in/mearnav/",
     github: "https://github.com/mearnav",
-    resume: "/Main_Resume.pdf",
+    resume: "/Arnav_Srivastava_Resume.pdf",
   },
 };
 
