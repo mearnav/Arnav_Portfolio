@@ -151,6 +151,16 @@ bullets: [
 
 export const projects = [
   {
+    title: "AI Exam Generation & Auto-Grading Platform",
+    desc:
+      "Built an end-to-end AI platform using RAG and agentic orchestration to generate syllabus-accurate exam questions, grounding an LLM (Llama 3.3 via Groq) in live web-retrieved context. Engineered a semantic uniqueness engine with vector embeddings (ChromaDB) to eliminate duplicate questions, and a multimodal auto-grading module using Gemini vision to score handwritten and typed answer sheets, deployed as a live Streamlit app.",
+    tags: ["Python", "RAG", "LLM", "Agentic AI", "Vector Search"],
+    code: "https://github.com/mearnav/Exam-AI",
+
+    tint: "bg-cyan-50",
+    bar: "bg-cyan-600",
+  },
+  {
     title: "OCR + Huffman Pipeline",
     desc:
       "Built a two-stage pipeline combining a UNet denoiser with a CNN-based OCR model trained on EMNIST Balanced + NoisyOffice datasets, achieving 96.97% digit accuracy. Implemented Adaptive Huffman Encoding (FGK algorithm) achieving 2.027 compression ratio and deployed as a FastAPI REST service with ~421ms inference latency.",
