@@ -161,16 +161,6 @@ export const projects = [
     bar: "bg-cyan-600",
   },
   {
-    title: "OCR + Huffman Pipeline",
-    desc:
-      "Built a two-stage pipeline combining a UNet denoiser with a CNN-based OCR model trained on EMNIST Balanced + NoisyOffice datasets, achieving 96.97% digit accuracy. Implemented Adaptive Huffman Encoding (FGK algorithm) achieving 2.027 compression ratio and deployed as a FastAPI REST service with ~421ms inference latency.",
-    tags: ["Python", "Deep Learning", "CNNs", "FastAPI", "Image Processing"],
-    code: "https://github.com/mearnav/OCR-Huffman-Pipeline",
-   
-    tint: "bg-violet-50",
-    bar: "bg-violet-600",
-  },
-  {
     title: "GenAI Product Intelligence",
     desc:
       "Built a GenAI-powered Text-to-SQL system using Python and an LLM that converts natural language questions into SQL queries on a SQLite database. Implemented SQL safety validation, LLM performance monitoring (p50/p90/p99 latency), and an analytics dashboard via Streamlit for real-time AI system reliability tracking.",
