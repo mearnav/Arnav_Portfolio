@@ -1,7 +1,7 @@
 "use client";
 
 import { Reveal } from "@/components/portfolio";
-import { education } from "@/lib/portfolio-data";
+import { education, certifications } from "@/lib/portfolio-data";
 
 export default function Education() {
   return (
@@ -70,6 +70,23 @@ export default function Education() {
             </Reveal>
           ))}
         </div>
+        <Reveal delay={0.2}>
+          <h3 className="mt-16 text-2xl font-bold tracking-tight text-slate-900">Certifications</h3>
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
+            {certifications.map((c) => (
+              <div key={c.name} className="rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-sm">
+                <div className="flex items-start gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-indigo-600 text-white">🏆</div>
+                  <div>
+                    <p className="font-semibold text-slate-900">{c.name}</p>
+                    <p className="mt-1 text-sm text-slate-600">{c.issuer}</p>
+                    <p className="text-sm text-slate-500">{c.date}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );

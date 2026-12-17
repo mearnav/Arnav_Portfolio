@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Cursor from "@/components/portfolio/Cursor";
 import HollowPurple from "@/components/portfolio/HollowPurple";
+import StarField from "@/components/portfolio/StarField";
 
 
 
@@ -30,6 +31,7 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <StarField />
         <HollowPurple />
         <Cursor />
         {children}

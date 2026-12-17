@@ -1,12 +1,12 @@
 export const profile = {
   name: "Arnav Srivastava",
-  role: "Data Scientist",
+  role: "Java Backend Developer · Data Engineer · Data Scientist",
   location: "Charlotte, North Carolina",
   summary:
-    "MS Data Science graduate from Indiana University Bloomington with hands-on experience in Python, SQL, machine learning, REST APIs, and AWS cloud services.",
+    "MS Data Science graduate from Indiana University Bloomington with hands-on experience in Java (Spring Boot), Angular, Python, SQL, machine learning, REST APIs, and AWS cloud services.",
   aboutTitle: "Turning data into meaningful stories",
   aboutText:
-   "I am an MS Data Science graduate student at Indiana University Bloomington with hands-on experience in Python, SQL, statistical modeling, machine learning, and AWS cloud services. I specialize in transforming complex datasets into actionable insights through EDA, predictive analytics, and end-to-end ML pipelines. I have built GenAI-powered systems, computer vision pipelines, and REST APIs deployed on AWS infrastructure.\n\nKnown for strong analytical thinking and a problem-solving mindset, I focus on building reliable, scalable data systems while communicating results clearly to both technical and non-technical audiences. I am currently seeking full-time opportunities in Data Science, AI/ML Engineering, and Python Developer roles where I can contribute to impactful, data-driven solutions.",
+   "I am an MS Data Science graduate student at Indiana University Bloomington with hands-on experience in Java, Python, SQL, statistical modeling, machine learning, and AWS cloud services. I build end-to-end systems, from REST APIs in Java (Spring Boot) and Angular front ends to ETL pipelines, ML models, and GenAI applications. I have built GenAI-powered systems, computer vision pipelines, and REST APIs deployed on AWS infrastructure.\n\nKnown for strong analytical thinking and a problem-solving mindset, I focus on building reliable, scalable data systems while communicating results clearly to both technical and non-technical audiences. I am currently seeking full-time opportunities in Java Backend Development, Data Engineering, Data Science, AI/ML Engineering, and Python Developer roles where I can contribute to impactful, data-driven solutions.",
   focus: ["Machine Learning", "Data Science & Analytics", "Cloud Computing(AWS)", "Statistical Modeling", "NLP", "Data Visualization & BI", "Deep Learning"],
   links: {
     email: "arnav.1508.srivastava@gmail.com",
@@ -21,22 +21,28 @@ export const education = [
     degree: "Master's in Data Science",
     school: "Indiana University Bloomington",
     location: "Indiana, United States",
-    date: "May 2026",
+    date: "Aug 2024 – May 2026",
     gpa: "3.4/4.00",
     accent: "from-blue-600 to-indigo-600",
     iconBg: "bg-blue-600",
-    courses: ["Machine Learning", "Statistics", "Data Mining", "Data Visualization", "Advance Database Concepts"],
+    courses: ["Statistics", "Data Mining", "Data Visualization", "Applied Algorithms"],
   },
   {
     degree: "B.Tech in Computer Science & Engineering",
     school: "SRM Institute of Science and Technology",
     location: "Chennai, India",
-    date: "June 2024",
+    date: "Aug 2020 – May 2024",
     gpa: "3.75/4.00",
     accent: "from-emerald-600 to-teal-600",
     iconBg: "bg-emerald-600",
-    courses: ["DSA", "OOP", "DBMS", "Operating Systems", "ML/DL", "Design and Analysis of Algorithms", "Artificial Intelligence", "Advanced Programming Practice"],
+    courses: ["Advanced Calculus", "Data Structures and Algorithms", "OOPs", "Database Management Systems"],
   },
+];
+
+export const certifications = [
+  { name: "Microsoft Azure Fundamentals (AZ-900)", issuer: "Bloomington, IN", date: "May 2026" },
+  { name: "PCAP-31-0x Certified Associate Python Programmer", issuer: "Charlotte, NC", date: "June 2026" },
+  { name: "Claude 101", issuer: "Anthropic Education, Charlotte, NC", date: "July 2026" },
 ];
 
 export const skillCards = [
@@ -122,7 +128,7 @@ export const experience = [
     date: "July 2026 – Present",
     role: "Backend Developer Intern",
     org: "Local Grown Salads",
-    location: "Hybrid, Charlotte, NC",
+    location: "Charlotte, NC",
     bullets: [
       "Built the farmer-sdk Python package (client class, Pydantic validation, error handling, versioned wheel, MkDocs docs) integrating Odoo 17 with Assembly and Agronomist APIs, backed by 27 passing unit tests.",
       "Mapped Agronomist product and grow-formula fields against Farmer's BOM needs, comparing PDFs, Excel mappings and the live PostgreSQL schema to flag gaps (missing carton data, 12 absent tables).",
@@ -133,10 +139,10 @@ export const experience = [
   },
   {
     kind: "Part-time",
-    date: "Jan 2026 – Present",
-    role: "Faculty Assistant – Data Science",
+    date: "Jan 2026 – May 2026",
+    role: "Faculty Assistance in Data Science (FADS)",
     org: "Indiana University Bloomington",
-    location: "Indiana, United States",
+    location: "Bloomington, IN",
     bullets: [
   "Engineered ETL pipelines in Python (Pandas) on multi-year Gallup panel data (2008–2017), implementing a data-quality validation routine with an 80% missingness threshold and vectorized Pandas/NumPy operations to merge yearly exports into one unified longitudinaldataset, optimizing memory and runtime at scale.",
   "Built reusable data-transformation modules and cross-year variable dictionaries in Python, applying schema harmonization and longitudinal data integration to consolidate demographic, attitudinal, and well-being constructs into an analysis-ready panel.",
@@ -148,7 +154,7 @@ export const experience = [
     date: "Mar 2021 - May 2024",
     role: "Backend Developer",
     org: "Nurture Dreams",
-    location: "Chennai, Tamil Nadu, India",
+    location: "Chennai, India",
     bullets: [
       "Developed role-based RESTful APIs with Python (Flask) and Java (Spring Boot) with SQL on AWS EC2, applying OOP design, structured exception handling (try/except/finally), parameterized architecture, and standardized JSON responses for secure, scalable data services.",
       "Built serverless ETL ingestion pipelines using AWS Lambda triggered by S3 uploads to validate and transform TXT/Excel/configuration files into analytics-ready structured datasets, automating batch-processing workflows and data-quality checks.",
@@ -187,9 +193,9 @@ bullets: [
 export const projects = [
   {
     title: "AI Exam Generation & Auto-Grading Platform",
-    desc: 
-      "Architected a modular, end-to-end application (10+ single-responsibility modules with OOP design) in Python and Java (Spring Boot), integrating multiple LLM and search APIs (Groq, Google Gemini, Tavily) with an agentic orchestration layer for input validation and a RAG pipeline that grounds generation in live web-retrieved syllabus context to produce original, copyright-safe questions. Designed the data layer with SQLAlchemy over a normalized schema alongside a ChromaDB vector store for semantic deduplication via vector embeddings and cosine-similarity search, with PDF generation/parsing pipelines (ReportLab, pdfplumber, PyMuPDF). Built a multimodal auto-grading and LLM-evaluation module that reads typed and handwritten answer sheets (Gemini vision) and scores responses via deterministic matching and LLM-as-judge evaluation, delivered through an Angular interface alongside a live Streamlit app.",
-    tags: ["Python", "Spring Boot", "RAG", "Agentic AI", "SQLAlchemy", "ChromaDB", "Gemini Vision"],
+    desc:
+      "Architected a modular, end-to-end application (10+ single-responsibility modules with OOP design) in Python and Java (Spring Boot) integrating multiple LLM and search APIs (Groq, Google Gemini, Tavily), with an agentic orchestration layer for input validation and a RAG pipeline grounding generation in live web-retrieved syllabus context to produce original, copyright-safe questions. Designed the data layer with SQLAlchemy over a normalized one-to-many schema (question sets ↔ questions/answers) alongside a ChromaDB vector store for semantic deduplication using vector embeddings and cosine-similarity search, and built PDF generation and parsing pipelines (ReportLab, pdfplumber, PyMuPDF) for document I/O, exposed through Spring Boot REST endpoints. Developed a multimodal auto-grading and LLM-evaluation module that reads typed and handwritten answer sheets (Gemini vision) and scores MCQ and open-ended responses via deterministic matching and LLM-as-judge evaluation, with a deterministic verification layer flagging malformed outputs; delivered through an Angular web interface alongside a live Streamlit web app.",
+    tags: ["Python", "Java", "Spring Boot", "Angular", "RAG", "Agentic AI", "SQLAlchemy", "ChromaDB", "Gemini Vision"],
     code: "https://github.com/mearnav/Exam-AI",
 
     tint: "bg-cyan-50",
@@ -198,8 +204,8 @@ export const projects = [
   {
     title: "GenAI Product Intelligence",
     desc:
-      "Built a GenAI-powered Text-to-SQL system using Python and an LLM that converts natural language questions into SQL queries on a SQLite database. Implemented SQL safety validation, LLM performance monitoring (p50/p90/p99 latency), and an analytics dashboard via Streamlit for real-time AI system reliability tracking.",
-    tags: ["Python", "GenAI", "SQL", "Streamlit", "LLM"],
+      "Built a GenAI Text-to-SQL backend with an LLM (Ollama / OpenAI-compatible) that converts natural-language business questions into SQL queries on SQLite, engineered as a modular Python pipeline with OOP design for maintainable, reusable components, surfaced via a Streamlit analytics dashboard. Implemented a SQL safety validation layer in Python to automatically block destructive operations (DELETE, DROP, UPDATE), preventing accidental or malicious database modifications before execution. Designed an LLM evaluation and monitoring module in Python (Pandas) tracking success/failure rates, latency (p50/p90/p99), failure classification, and a full query log with timestamps and row counts, with a Streamlit dashboard for real-time reliability monitoring.",
+    tags: ["Python", "GenAI", "SQL", "Streamlit", "LLM", "Ollama"],
     code: "https://github.com/mearnav/genai-product-intelligence",
 
     tint: "bg-sky-50",
@@ -208,8 +214,8 @@ export const projects = [
   {
     title: "IndyGo Ridership & On-Time Performance Dashboard",
     desc:
-      "Built a Power BI dashboard analyzing IndyGo ridership and on-time performance (2022–2024). Integrated and validated 9 fact/dimension tables, cleaned missing values and duplicates, and created interactive visuals with custom measures, route simplification, and map visuals highlighting the busiest stops.",
-    tags: ["Power BI", "Data Analytics", "SQL", "Data Cleaning", "Dashboard Design"],
+      "Built a data-integration pipeline consolidating 9 fact/dimension tables across a multi-year transit dataset (2022–2024), enforcing schema validation and NULL standardization in Power Query to ensure data integrity across all tables. Engineered data-transformation logic (hour-level extraction, route simplification) and modeled relationships into a clean, query-optimized star schema with DAX measures to evaluate ridership and on-time performance trends. Designed an interactive Power BI dashboard with route-level filtering, geospatial map visualizations, and multi-page layouts, delivering data storytelling visuals that translated transit KPIs into actionable operational insights for stakeholders.",
+    tags: ["Power BI", "Data Analytics", "SQL", "DAX", "Power Query", "Dashboard Design"],
     code: "https://github.com/mearnav/Indygo-PowerBI",
 
     tint: "bg-amber-50",
@@ -228,8 +234,8 @@ export const projects = [
   {
     title: "Smart System for Workplace Posture Monitoring",
     desc:
-      "Built a deep learning system using CNNs to track and evaluate employee posture in real time via surveillance footage. Refined CNN models to categorize postures, applied normalization and data splitting, and integrated real-time video processing using OpenCV and TensorFlow.",
-    tags: ["Python", "Deep Learning", "CNNs", "OpenCV", "TensorFlow"],
+      "Developed a real-time posture classification system using CNNs (deep learning) and OpenCV to categorize multiple employee postures from live surveillance footage, extending support to multi-person detection in a single frame. Built an OpenCV video ingestion and preprocessing pipeline (normalization, splitting, scaling) in Python to convert raw surveillance footage into a structured dataset for model training and live inference. Engineered a feature-extraction module from body-point coordinates and ran model training & evaluation on the CNN across posture classes using classification metrics, iterating on the architecture to improve real-time prediction accuracy.",
+    tags: ["Python", "Deep Learning", "CNNs", "OpenCV", "Computer Vision"],
     code: "https://github.com/mearnav/Major-Project-2024",
     
     tint: "bg-indigo-50",

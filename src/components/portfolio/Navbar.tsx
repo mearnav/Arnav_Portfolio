@@ -66,7 +66,7 @@ export default function Navbar() {
     el.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
-  if (!hasMounted) return <header className="sticky top-0 z-50 w-full h-16 bg-slate-950" />;
+  if (!hasMounted) return <header className="sticky top-0 z-50 w-full h-16" />;
 
   return (
     <header
@@ -74,7 +74,7 @@ export default function Navbar() {
         "sticky top-0 z-50 w-full border-b transition-all duration-300",
         isScrolled
           ? "bg-slate-950/80 backdrop-blur border-slate-800"
-          : "bg-slate-950 border-transparent",
+          : "bg-[rgba(3,0,20,0.55)] backdrop-blur-md border-white/5",
       ].join(" ")}
     >
       <style>{`
@@ -128,7 +128,7 @@ export default function Navbar() {
         </button>
 
         {/* Nav links */}
-        <nav className="hidden items-center gap-1 text-sm md:flex">
+        <nav className="hidden items-center gap-1 rounded-full border border-white/10 bg-[rgba(8,6,28,0.8)] px-2 py-1 text-sm backdrop-blur md:flex">
           {navLinks.map((item) => {
             const isActive = activeLink === item.href;
             const isClicked = clickedLink === item.href;
@@ -139,7 +139,7 @@ export default function Navbar() {
                 onClick={() => scrollToSection(item.href)}
                 className="relative px-3 py-1.5 rounded-lg transition-all duration-300 group"
                 style={{
-                  color: isActive ? "#ffffff" : "rgba(255,255,255,0.5)",
+                  color: isActive ? "#ffffff" : "rgba(255,255,255,0.85)",
                   backgroundColor: isActive ? "rgba(59,130,246,0.1)" : "transparent",
                 }}
               >

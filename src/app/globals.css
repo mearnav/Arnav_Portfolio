@@ -134,8 +134,9 @@
 }
 
 /* ── Dark base so video shows through ── */
+html { background-color: #030014; }
 body {
-  background-color: #0a0f1e !important;
+  background-color: transparent !important;
   color: #ffffff !important;
 }
 
