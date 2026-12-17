@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Cursor from "@/components/portfolio/Cursor";
+import HollowPurple from "@/components/portfolio/HollowPurple";
 
 
 
@@ -29,6 +30,7 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <HollowPurple />
         <Cursor />
         {children}
       </body>

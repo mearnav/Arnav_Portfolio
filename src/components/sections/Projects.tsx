@@ -23,7 +23,7 @@ function NeonCard({ p, i }: { p: (typeof projects)[0]; i: number }) {
       className="relative cursor-default transition-all duration-500"
       style={{
         borderRadius: "4px",
-        backgroundColor: "#050510",
+        backgroundColor: hovered ? "#050510" : "transparent",
         border: `1px solid ${hovered ? neon.color : "rgba(255,255,255,0.1)"}`,
         padding: "24px",
         boxShadow: hovered

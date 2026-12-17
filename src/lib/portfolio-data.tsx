@@ -1,7 +1,7 @@
 export const profile = {
   name: "Arnav Srivastava",
   role: "Data Scientist",
-  location: "Bloomington, Indiana",
+  location: "Charlotte, North Carolina",
   summary:
     "MS Data Science graduate from Indiana University Bloomington with hands-on experience in Python, SQL, machine learning, REST APIs, and AWS cloud services.",
   aboutTitle: "Turning data into meaningful stories",
@@ -40,45 +40,80 @@ export const education = [
 ];
 
 export const skillCards = [
-  { title: "Programming", icon: "code", chips: ["Python", "SQL", "Object-Oriented Programming", "C++", "REST API Development"] },
-  { title: "Analytics & BI", icon: "code", chips: ["EDA",
-"Data Visualization",
-"Data Storytelling",
-"Dashboarding",
-"A/B Testing",
-"Hypothesis Testing",
-"Data Cleaning & Preprocessing",
-"Reporting & Insights"]},
-  { title: "Machine Learning & AI", icon: "brain", chips: ["PyTorch", "TensorFlow", "Scikit-learn", "Keras", "OpenCV", "CNNs", "YOLOv8", "Real-Time Video Analytics", "Predictive Analytics"] },
   {
-title: "Data Science",
-icon: "chart",
-chips: [
-  "Regression",
-  "Classification",
-  "Data Mining",
-  "Feature Engineering",
-  "Predictive Analytics",
-  "Statistical Analysis",
-  "NumPy"
-]
-},
-  { title: "Databases & Tools", icon: "db", chips: ["MySQL", "Oracle", "SQL Queries", "Stored Procedures", "Workbench", "Postman", "JSON", "SQL Developer"] },
+    title: "Languages",
+    icon: "languages",
+    chips: ["Python", "Java", "SQL", "R"],
+  },
   {
-title: "Cloud & Big Data",
-icon: "cloud",
-chips: [
-  "AWS",
-  "Azure",
-  "EC2",
-  "S3",
-  "Databricks",
-  "Lambda",
-  "SSH",
-  "API Testing"
-]
-},
-  { title: "Dev Tools", icon: "tools", chips: ["Git", "GitHub", "Jupyter Notebook", "Visual Studio", "Power BI", "Tableau"] },
+    title: "Machine Learning",
+    icon: "ml",
+    chips: [
+      "Statistical Modeling", "Hypothesis Testing", "Causal Inference (DiD)",
+      "Regression & Classification", "Exploratory Data Analysis (EDA)",
+      "Data Cleaning & Preprocessing", "Feature Engineering", "Deep Learning",
+      "CNNs", "Computer Vision",
+    ],
+  },
+  {
+    title: "Generative AI",
+    icon: "genai",
+    chips: [
+      "LLM Evaluation", "Retrieval-Augmented Generation (RAG)", "Vector Embeddings",
+      "Agentic AI", "AI Agents", "Multimodal AI (Vision-Language Models)",
+      "LLM Application Development", "Prompt Engineering",
+    ],
+  },
+  {
+    title: "Data Engineering",
+    icon: "data-eng",
+    chips: [
+      "ETL/ELT", "Data Pipeline Development", "Data Transformation",
+      "Schema Harmonization", "Longitudinal Data Integration", "Data Quality Validation",
+      "Schema Design", "SQL Migrations", "API Integration",
+      "Stored Procedures & Functions", "Batch Processing Workflows", "Data Structures & Algorithms",
+    ],
+  },
+  {
+    title: "Backend & Software Engineering",
+    icon: "backend",
+    chips: [
+      "REST API Development", "Flask", "Spring Boot", "Angular", "OOP",
+      "CRUD Operations", "Structured Exception Handling", "Parameterized APIs",
+      "JSON Response Standardization", "Pydantic", "Unit Testing", "Docker",
+      "CI/CD Concepts", "MkDocs",
+    ],
+  },
+  {
+    title: "Visualization",
+    icon: "viz",
+    chips: ["Power BI", "Tableau", "Streamlit", "Jupyter Notebook"],
+  },
+  {
+    title: "Cloud/DB",
+    icon: "cloud-db",
+    chips: [
+      "AWS (EC2, Lambda, S3)", "Microsoft Azure", "PostgreSQL", "MySQL",
+      "Oracle", "SQLite", "ChromaDB", "SQLAlchemy",
+    ],
+  },
+  {
+    title: "Tools",
+    icon: "tools",
+    chips: [
+      "Odoo 17", "Pandas", "NumPy", "SciPy", "Scikit-learn", "OpenAI",
+      "Ollama LLMs", "Google Gemini", "Groq", "Tavily", "OpenCV", "Postman",
+      "Git", "GitHub", "JIRA",
+    ],
+  },
+  {
+    title: "Interpersonal",
+    icon: "interpersonal",
+    chips: [
+      "Stakeholder Communication", "Cross-functional Collaboration",
+      "Data Storytelling", "Data-Driven Decision Making", "Problem Solving",
+    ],
+  },
 ];
 
 export const experience = [
@@ -89,11 +124,11 @@ export const experience = [
     org: "Local Grown Salads",
     location: "Hybrid, Charlotte, NC",
     bullets: [
-      "Built an automated Bill of Materials (BOM) cloning system in Odoo 17 using Python and the Odoo ORM, extending product.template with custom fields and enabling new product variants to inherit components from master BOMs without manual entry.",
-      "Designed a BOM recipe engine that auto-generates component lists for 7 product-packaging combinations (Microgreens, Herbs, Greens, Small Vegetables), integrating with Odoo's Manufacturing module (mrp.bom, mrp.bom.line) to sync Bills of Materials and Work Orders.",
-      "Analyzed SOPs, XML product data, and PostgreSQL schemas to correct component names across BOMs, validating changes via the Odoo shell and PostgreSQL in a Docker-based development environment.",
-      "Investigated data mapping (LGS_Data_Mapping_2025) to link growing-location context (Farm, Growroom, Grow Unit, Harvest/Crop) to real-time Inspector alerts, identifying alert_id as the reliable join key and proposing a fix for a farm_id linkage gap.",
-      "Collaborated cross-functionally with the Inspector team in an Agile/Scrum environment (JIRA, Git/GitHub PR workflow) to scope a Python package for real-time growing-location integration, authoring technical documentation of findings and integration approach.",
+      "Built the farmer-sdk Python package (client class, Pydantic validation, error handling, versioned wheel, MkDocs docs) integrating Odoo 17 with Assembly and Agronomist APIs, backed by 27 passing unit tests.",
+      "Mapped Agronomist product and grow-formula fields against Farmer's BOM needs, comparing PDFs, Excel mappings and the live PostgreSQL schema to flag gaps (missing carton data, 12 absent tables).",
+      "Developed Odoo 17 inventory and scheduling logic in Python, with formula-driven BOM quantities, shortage-only requests, grow-start dates from delivery date and grow days, and recurring orders created by a daily cron.",
+      "Engineered PostgreSQL integrations with SQL migrations (Assembly status updates, 8 Inspector location tables), validated with 60 self-checks on dummy data, in Docker with a Git pull-request workflow and JIRA.",
+
     ],
   },
   {
@@ -103,22 +138,22 @@ export const experience = [
     org: "Indiana University Bloomington",
     location: "Indiana, United States",
     bullets: [
-  "Conducted systematic data mining on multi-year Gallup panel datasets to extract structured behavioral and attitudinal patterns across survey cohorts.",
-  "Applied an 80% missingness threshold to remove low-quality variables, manually reviewed dropped features, and standardized yearly datasets before appending them into a unified longitudinal structure.",
-  "Processed and analyzed attitudinal and open-ended survey constructs, applying text normalization and variable harmonization to prepare unstructured response data for downstream modeling.",
-  "Performed exploratory factor analysis and contributed to refined year-month analytical datasets, including focused work on PURPOSE/HWB measures and the 2014–2017 event-aligned modeling window.",
+  "Engineered ETL pipelines in Python (Pandas) on multi-year Gallup panel data (2008–2017), implementing a data-quality validation routine with an 80% missingness threshold and vectorized Pandas/NumPy operations to merge yearly exports into one unified longitudinaldataset, optimizing memory and runtime at scale.",
+  "Built reusable data-transformation modules and cross-year variable dictionaries in Python, applying schema harmonization and longitudinal data integration to consolidate demographic, attitudinal, and well-being constructs into an analysis-ready panel.",
+  "Designed a Difference-in-Differences (DiD) causal inference framework and ran hypothesis testing to estimate intervention effects, sharpening the 2014–2017 event-aligned modeling window for behavioral research.",
+  "Applied K-Means clustering (Scikit-learn) and exploratory factor analysis to segment survey response patterns across cohorts, surfacing actionable demographic insights for stakeholders.",
   ],
   },
   {kind: "Full-time",
-    date: "Aug 2021 - Jan 2024",
-    role: "Python Developer & Cloud Engineer",
+    date: "Mar 2021 - May 2024",
+    role: "Backend Developer",
     org: "Nurture Dreams",
     location: "Chennai, Tamil Nadu, India",
     bullets: [
-      "Deployed and managed backend services on AWS EC2 using custom AMIs, configuring SSH, security groups, and IAM roles/policies to ensure secure, scalable cloud infrastructure.",
-      "Designed and implemented secure, role-based RESTful APIs using Python (Flask) and SQL, integrating AWS IAM-based access control and standardized JSON responses for academic data.",
-      "Built serverless data processing workflows using AWS Lambda triggered by S3 uploads to ingest, validate, and transform TXT/Excel/configuration files into analytics-ready JSON datasets.",
-      "Developed a unified, parameterized API architecture with activity tracking and logging, and built scalable ingestion and batch processing pipelines using Lambda and S3 for automated structured and semi-structured data integration.",
+      "Developed role-based RESTful APIs with Python (Flask) and Java (Spring Boot) with SQL on AWS EC2, applying OOP design, structured exception handling (try/except/finally), parameterized architecture, and standardized JSON responses for secure, scalable data services.",
+      "Built serverless ETL ingestion pipelines using AWS Lambda triggered by S3 uploads to validate and transform TXT/Excel/configuration files into analytics-ready structured datasets, automating batch-processing workflows and data-quality checks.",
+      "Integrated the OpenAI API behind Spring Boot services to auto-generate class-specific question papers and grade scanned answer sheets, and built the Angular front end for teachers to generate, review and download papers, eliminating manual teacher effort and cutting question repetition across exam cycles.",
+      "Engineered SQL stored procedures and functions, invoked from Java (Spring Boot) service layers, to automate CRUD operations, enforcing data integrity and consistent transformation logic across the ingestion and reporting layers.",
     ],
   },
 {
@@ -152,9 +187,9 @@ bullets: [
 export const projects = [
   {
     title: "AI Exam Generation & Auto-Grading Platform",
-    desc:
-      "Built an end-to-end AI platform using RAG and agentic orchestration to generate syllabus-accurate exam questions, grounding an LLM (Llama 3.3 via Groq) in live web-retrieved context. Engineered a semantic uniqueness engine with vector embeddings (ChromaDB) to eliminate duplicate questions, and a multimodal auto-grading module using Gemini vision to score handwritten and typed answer sheets, deployed as a live Streamlit app.",
-    tags: ["Python", "RAG", "LLM", "Agentic AI", "Vector Search"],
+    desc: 
+      "Architected a modular, end-to-end application (10+ single-responsibility modules with OOP design) in Python and Java (Spring Boot), integrating multiple LLM and search APIs (Groq, Google Gemini, Tavily) with an agentic orchestration layer for input validation and a RAG pipeline that grounds generation in live web-retrieved syllabus context to produce original, copyright-safe questions. Designed the data layer with SQLAlchemy over a normalized schema alongside a ChromaDB vector store for semantic deduplication via vector embeddings and cosine-similarity search, with PDF generation/parsing pipelines (ReportLab, pdfplumber, PyMuPDF). Built a multimodal auto-grading and LLM-evaluation module that reads typed and handwritten answer sheets (Gemini vision) and scores responses via deterministic matching and LLM-as-judge evaluation, delivered through an Angular interface alongside a live Streamlit app.",
+    tags: ["Python", "Spring Boot", "RAG", "Agentic AI", "SQLAlchemy", "ChromaDB", "Gemini Vision"],
     code: "https://github.com/mearnav/Exam-AI",
 
     tint: "bg-cyan-50",
